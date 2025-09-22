@@ -56,9 +56,3 @@ Please review the questions below and provide your inputs wherever applicable.
   (e.g., GST, customs regulations, ISO)  
 
 ---
-
-## Next Steps
-Please fill out the above questionnaire. Your responses will help us:  
-1. Define the project scope.  
-2. Prioritize features for the first release (MVP).  
-3. Estimate cost and timeline.  
