@@ -7,7 +7,7 @@ Please review the questions below and provide your inputs wherever applicable.
 
 ## 1. Business Goals
 - What is the main purpose of this software?  
-  (e.g., tracking shipments, invoicing, compliance management, reporting, or others)  
+  (e.g.,saving bills, tracking shipments, invoicing, compliance management, reporting, or others)  
 
 ---
 
